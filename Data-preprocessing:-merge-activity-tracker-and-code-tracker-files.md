@@ -13,15 +13,17 @@ The **codetracker plugin** allows collecting the sequence of code snapshots, as 
 - a current chosen task;
 - student’s age. Available values: 1-100;
 - student's programming experience. Available values:
-  - LESS_THAN_HALF_YEAR
-  - FROM_HALF_TO_ONE_YEAR
-  - FROM_ONE_TO_TWO_YEARS
-  - FROM_TWO_TO_FOUR_YEARS
-  - FROM_FOUR_TO_SIX_YEARS
-  - MORE_THAN_SIX
+  - LESS_THAN_HALF_YEAR;
+  - FROM_HALF_TO_ONE_YEAR;
+  - FROM_ONE_TO_TWO_YEARS;
+  - FROM_TWO_TO_FOUR_YEARS;
+  - FROM_FOUR_TO_SIX_YEARS;
+  - MORE_THAN_SIX.
 
-An example of the *code tracker* file:
+An example of the *codetracker* file:
+
 TODO: ADD IMAGE
+
 
 
 ## Activity tracker plugin
