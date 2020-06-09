@@ -1,15 +1,16 @@
 ## Description
 
-The module allows adding _int experience_ column in the files. It can be useful if you need to sort the experience values. _Int experience_ values can be found in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the **INT_EXPERIENCE** const).
+This module allows adding _int experience_ column in the files. It can be useful if you need to sort the data by the users' experience. _Int experience_ values can be found in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the `INT_EXPERIENCE` Enum class).
 
 ## Usage
 
-You should use **add_int_experience** method from [int_experience_adding.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/preprocessing/int_experience_adding.py).
+Use **add_int_experience** method from [int_experience_adding.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/preprocessing/int_experience_adding.py).
 
 Argument                 | Description
 ---                      | ---
-**path**                 |  path of the files
-**result_folder_prefix** |  result folder name prefix. Default value is **int_exp**
+**path**                        |  path to a directory with files in a single language
+**result_folder_prefix** |  the output directory name prefix. The default value is **int_exp**
+
 
 An example of the main folder structure before usage:
 
