@@ -16,7 +16,7 @@ An example of the main folder structure before usage:
 
 - python
     - pies
-      - ati_{activity tracker file id}_{student file name}_{hash prefix}.csv
+      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
-      - di_{code tracker file id}_{student file name}_{hash prefix}.csv
+      - di_{code tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
