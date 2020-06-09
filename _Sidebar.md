@@ -7,3 +7,6 @@
   - [Remove inefficient statements](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-inefficient-statements)
   - [Add int experience column](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-add-int-experience-column)
 - [Visualization](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization)
+  - [Participants distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-participants-distribution)
+  - [Tasks distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-tasks-distribution)
+  - [Splitting plots](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-splitting-plots)
