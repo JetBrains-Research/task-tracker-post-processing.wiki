@@ -1,2 +1,8 @@
 - [Home](https://github.com/JetBrains-Research/codetracker-data/wiki/Home)
 - [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing)
+  - [Merge activity-tracker and code-tracker files](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-merge-activity-tracker-and-code-tracker-files)
+  - [Find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks)
+  - [Split the data](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-split-the-data)
+  - [Remove intermediate diffs](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-intermediate-diffs)
+  - [Remove inefficient statements](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-inefficient-statements)
+  - [Add int experience column](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-add-int-experience-column)
