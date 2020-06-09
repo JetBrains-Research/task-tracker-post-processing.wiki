@@ -1,1 +1,8 @@
-TODO
+## Description
+
+You can visualize different parts of the pipeline:
+
+- Participants distribution. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-participants-distribution)
+- Tasks distribution. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-tasks-distribution)
+- Splitting plots. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-splitting-plots)
+
