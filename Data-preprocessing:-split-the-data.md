@@ -37,13 +37,13 @@ An example of the main folder structure after usage:
 - collected_data_{result_name_suffix}
   - cpp
     - pies
-      - ati_{activity tracker file id}_{student file name}_{hash prefix}.csv
+      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
-      - di_{code tracker file id}_{student file name}_{hash prefix}.csv
+      - di_{code tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
   - python
     - pies
-      - ati_{activity tracker file id}_{student file name}_{hash prefix}.csv
+      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
-      - di_{code tracker file id}_{student file name}_{hash prefix}.csv
+      - di_{code tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
