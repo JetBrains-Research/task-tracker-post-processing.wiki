@@ -17,6 +17,6 @@ Argument      | Description
 
 An example of a tasks distribution plot:
 
-![An example of a tasks distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/images/tasks_distribution.gif)
+![An example of a tasks distribution plot](https://github.com/JetBrains-Research/codetracker-data/wiki/images/tasks_distribution.gif)
 
-Todo: add a new one with different languages
+**Todo: add a new one with different languages**
