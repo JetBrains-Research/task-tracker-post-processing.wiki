@@ -10,3 +10,4 @@ students.
 ## Documentation
 
 - [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing)
+- [Visualization](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization)
