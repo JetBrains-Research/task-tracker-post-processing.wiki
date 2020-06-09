@@ -1,2 +1,2 @@
-- [Home](https://github.com/JetBrains-Research/codetracker-data/wiki#home)
-- [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki#data-preprocessing)
+- [Home](https://github.com/JetBrains-Research/codetracker-data/wiki/Home)
+- [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing)
