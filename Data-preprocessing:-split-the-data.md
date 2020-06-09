@@ -1,20 +1,20 @@
 ## Description
 
-The module allows split files into tasks. You can find the available tasks in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the **TASK** const).
+This module allows to split files into tasks. You can find the available tasks in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the `TASK` Enum  class).
 
-**Note:** You can read the instruction how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks) page.
+**Note:** You can read the instruction on how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks) page.
 
 ## Usage
 
-You should use **split_tasks_into_separate_files** method from [splitting.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/splitting/splitting.py).
+Use **split_tasks_into_separate_files** method from [splitting.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/splitting/splitting.py).
 
 Argument               | Description
 ---                    | ---
-**path**               |  path of the files
-**result_name_suffix** |  result folder name suffix. Default value is **separated_tasks**
+**path**               |  path to the directory with files
+**result_name_suffix** |  the output directory name suffix. The default value is **separated_tasks**
 
 
-An example of the main folder structure before usage:
+An example of the root directory structure before usage:
 - collected_data
   - cpp
     - ati_{activity tracker file id}
@@ -34,7 +34,7 @@ An example of the main folder structure before usage:
 
 An example of the main folder structure after usage:
 
-- collected_data
+- collected_data_{result_name_suffix}
   - cpp
     - pies
       - ati_{activity tracker file id}_{student file name}_{hash prefix}.csv
@@ -47,10 +47,3 @@ An example of the main folder structure after usage:
       - ...
       - di_{code tracker file id}_{student file name}_{hash prefix}.csv
       - ...
-
-
-**Note**: the available languages are:
-- Java
-- Python
-- Kotlin
-- C++
