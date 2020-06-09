@@ -1,13 +1,13 @@
 ## Description
 
-The module allows removing inefficient statements in the files. Use [pylint](https://pypi.org/project/pylint/) library to detect such kind of statements. For example, in the code fragment:
+This module allows removing inefficient statements in the files. We use [pylint](https://pypi.org/project/pylint/) library to detect such kinds of statements. For example, in the code fragment:
 ```
 a = input()
 print
 ```
 the statement `print` is an inefficient statement.
 
-**Note**: it is available only for Python language.
+**Note**:  available only for Python language.
 
 
 ## Usage
@@ -16,10 +16,10 @@ You should use **remove_inefficient_statements** method from [inefficient_statem
 
 Argument                 | Description
 ---                      | ---
-**path**                 |  path of the files. You should send a folder with files for one language
-**result_folder_prefix** |  result folder name prefix. Default value is **remove_inefficient_statements**
+**path**                        |  path to a directory with files in a single language
+**result_folder_prefix** |  the output directory name prefix. The default value is **remove_inefficient_statements**
 
-An example of the main folder structure before usage:
+An example of the root directory structure before usage:
 
 - python
     - pies
