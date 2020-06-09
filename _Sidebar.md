@@ -6,4 +6,4 @@
   - [Remove intermediate diffs](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-intermediate-diffs)
   - [Remove inefficient statements](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-inefficient-statements)
   - [Add int experience column](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-add-int-experience-column)
-- [Visualization]()
+- [Visualization](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization)
