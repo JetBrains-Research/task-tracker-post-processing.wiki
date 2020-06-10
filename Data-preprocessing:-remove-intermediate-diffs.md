@@ -18,7 +18,7 @@ Use **remove_intermediate_diffs** method from [intermediate_diffs_removing.py](h
 Argument                     | Description
 ---                                 | ---
 **path**                        |  path to a directory with files in a single language
-**result_folder_prefix** |  the output directory name prefix. The default value is **remove_intermediate_diffs**
+**output_directory_prefix** |  the output directory name prefix. The default value is **remove_intermediate_diffs**
 
 An example of the root directory structure before usage:
 
