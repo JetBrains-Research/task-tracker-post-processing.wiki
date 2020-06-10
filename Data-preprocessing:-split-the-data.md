@@ -11,7 +11,7 @@ Use **split_tasks_into_separate_files** method from [splitting.py](https://githu
 Argument               | Description
 ---                    | ---
 **path**               |  path to the directory with files
-**result_name_suffix** |  the output directory name suffix. The default value is **separated_tasks**
+**output_directory_suffix** |  the output directory name suffix. The default value is **separated_tasks**
 
 
 An example of the root directory structure before usage:
