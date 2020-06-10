@@ -17,7 +17,7 @@ You should use **remove_inefficient_statements** method from [inefficient_statem
 Argument                 | Description
 ---                      | ---
 **path**                        |  path to a directory with files in a single language
-**result_folder_prefix** |  the output directory name prefix. The default value is **remove_inefficient_statements**
+**output_directory_prefix** |  the output directory name prefix. The default value is **remove_inefficient_statements**
 
 An example of the root directory structure before usage:
 
