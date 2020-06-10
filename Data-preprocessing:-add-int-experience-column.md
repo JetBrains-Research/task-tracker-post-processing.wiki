@@ -9,7 +9,7 @@ Use **add_int_experience** method from [int_experience_adding.py](https://github
 Argument                 | Description
 ---                      | ---
 **path**                        |  path to a directory with files in a single language
-**result_folder_prefix** |  the output directory name prefix. The default value is **int_exp**
+**output_directory_prefix** |  the output directory name prefix. The default value is **int_exp**
 
 
 An example of the main folder structure before usage:
