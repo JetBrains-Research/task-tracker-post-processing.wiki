@@ -1,6 +1,6 @@
 ## Description
 
-This module allows removing inefficient statements in the files. We use [pylint](https://pypi.org/project/pylint/) library to detect such kinds of statements. For example, in the code fragment:
+This module allows to remove inefficient statements in the files. We use [pylint](https://pypi.org/project/pylint/) library to detect such kinds of statements. For example, in the code fragment:
 ```
 a = input()
 print
@@ -12,7 +12,7 @@ the statement `print` is an inefficient statement.
 
 ## Usage
 
-You should use **remove_inefficient_statements** method from [inefficient_statements_removing.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/preprocessing/inefficient_statements_removing.py).
+Use **remove_inefficient_statements** method from [inefficient_statements_removing.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/preprocessing/inefficient_statements_removing.py).
 
 Argument                 | Description
 ---                      | ---
@@ -25,5 +25,5 @@ An example of the root directory structure before usage:
     - pies
       - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
-      - di_{code tracker file id}\_{student file name}\_{hash prefix}.csv
+      - di_{codetracker file id}\_{student file name}\_{hash prefix}.csv
       - ...
