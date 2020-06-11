@@ -1,8 +1,10 @@
 ## Description
 
-This module allows visualizing the participant's distribution. 
+This module allows to visualize the participant's distribution. 
 
 **Note**: Run _before_ [split the data](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-split-the-data) because the structure of the old file is used to count unique users.
+
+**Todo**: add description for the old file
 
 ## Usage
 
