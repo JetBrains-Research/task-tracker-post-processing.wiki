@@ -20,11 +20,14 @@ Argument                 | Description
 **path**                        |  path to a directory with files in a single language
 **output_directory_prefix** |  the output directory name prefix. The default value is **remove_inefficient_statements**
 
-An example of the root directory structure before usage:
+An example of the root input directory structure before usage:
 
-- python
-    - pies
-      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
-      - di_{codetracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
+```
+-root
+  --python
+   ---task1
+    ----user_N1_files
+  --cpp
+   ---task1
+    ----user_N2_files
+```
