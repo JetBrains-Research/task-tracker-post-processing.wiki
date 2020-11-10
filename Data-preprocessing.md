@@ -10,12 +10,13 @@ the same time with the activity tracker plugin.
 ## Preprocessing
 
 The correct order for data preprocessing is:
-1. Merge activity-tracker and code-tracker files. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-merge-activity-tracker-and-code-tracker-files).
-2. Find tests results for the tasks. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks).
-3. Split data. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-split-the-data).
-4. Remove intermediate diffs. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-intermediate-diffs).
-5. Remove inefficient statements. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-inefficient-statements).
-6. Add _int experience_ column. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-add-int-experience-column).
+1. Primary data processing. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-primary-data-processing).
+2. Merge activity-tracker and code-tracker files. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-merge-activity-tracker-and-code-tracker-files).
+3. Find tests results for the tasks. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks).
+4. Reorganize files structure. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-reorganize-files-structure).
+5. [Optional] Remove intermediate diffs. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-intermediate-diffs).
+6. [Optional, only for Python language] Remove inefficient statements. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-remove-inefficient-statements).
+7. [Optional] Add _int experience_ column. See [documentation](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-add-int-experience-column).
 
 **Note:** you can use the actions independently, the data for the Nth step must have passed all the steps before it.
 
