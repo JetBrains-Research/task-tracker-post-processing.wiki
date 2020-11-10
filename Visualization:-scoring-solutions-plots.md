@@ -1,20 +1,35 @@
 ## Description
 
-This module allows to visualize the tasks' distribution. 
+This module allows to visualize how the score of the solution was changed. 
+We consider only correct code snapshots (the score is not -1)
 
-**Note**: Run _after_ [reorganize files structure](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-reorganize-files-structure).
+**Note**: Run _after_ [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks).
 
 ## Usage
 
-Use **plot_tasks_statistics** method from [tasks_statistics_plots.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/plots/tasks_statistics_plots.py) to plot tasks statistics.
+Use **plot_scoring_solutions** method from [scoring_solutions_plots.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/statistics_gathering/scoring_solutions_plots.py).
 
-Argument      | Description
----           | ---
-**path**      |  path of directory with files
-**plot_name** |  allows to choose the filename. The default value is _task_distribution_plot_.
-**format**    |  allows to save the output into different formats. The default value is `html` because the plots are interactive. Available values: `html` and `png`. Please use these values from [consts.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the **EXTENSION** Enum class).
-**auto_open** |  allows to open the plots automatically. The default value is `False`.
+Argument | Description
+---      | ---
+**ct_file_path** |  path to a code tracker file
 
-An example of a tasks distribution plot:
+**TODO**: change images?
 
-![An example of a tasks distribution plot](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/tasks_distribution.gif)
+Some examples of charts:
+
+<details><summary>First example</summary>
+<p>
+
+![First example](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/scoring_1.png)
+
+</p>
+</details>
+
+
+<details><summary>Second example</summary>
+<p>
+
+![First example](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/scoring_2.png)
+
+</p>
+</details>
