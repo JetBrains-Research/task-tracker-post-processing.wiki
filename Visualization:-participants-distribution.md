@@ -13,8 +13,23 @@ Argument | Description
 ---      | ---
 **ct_file_path** |  path to a code tracker file
 
+**TODO**: change images?
+
 Some examples of charts:
+
+<details><summary>First example</summary>
+<p>
 
 ![First example](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/scoring_1.png)
 
-![Second example](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/scoring_2.png)
+</p>
+</details>
+
+
+<details><summary>Second example</summary>
+<p>
+
+![First example](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/scoring_2.png)
+
+</p>
+</details>
