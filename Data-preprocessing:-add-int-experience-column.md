@@ -1,6 +1,9 @@
 ## Description
 
-This module allows to add the _int experience_ column to the files. It can be useful if you need to sort the data by the users' experience. _Int experience_ values can be found in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the `INT_EXPERIENCE` Enum class).
+This module allows to add the _int experience_ column to the files. It can be useful if you need to sort the data by 
+the users' experience. _Int experience_ values can be found in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the `INT_EXPERIENCE` Enum class).
+
+**Note**: It may be necessary for files with old data format
 
 ## Usage
 
@@ -14,9 +17,12 @@ Argument                 | Description
 
 An example of the root input directory structure before usage:
 
-- python
-    - pies
-      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
-      - di_{codetracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
+```
+-root
+  --python
+   ---task1
+    ----user_N1_files
+  --cpp
+   ---task1
+    ----user_N2_files
+```

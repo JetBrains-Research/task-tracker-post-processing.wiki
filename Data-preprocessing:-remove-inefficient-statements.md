@@ -1,6 +1,7 @@
 ## Description
 
-This module allows to remove inefficient statements in the files. We use [pylint](https://pypi.org/project/pylint/) library to detect such kinds of statements. For example, in the code fragment:
+This module allows to remove inefficient statements in the files. 
+We use [pylint](https://pypi.org/project/pylint/) library to detect such kinds of statements. For example, in the code fragment:
 ```
 a = input()
 print

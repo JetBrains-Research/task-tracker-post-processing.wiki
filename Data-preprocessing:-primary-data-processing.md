@@ -29,4 +29,35 @@ programming experience, gender, and country. *Codetracker* files can have any na
 - student’s country;
 - student’s gender;
 
-An example of the *codetracker* file you can find [here](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/codetracker_file_example.csv).
+An example of the *codetracker* file can be found [here](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/codetracker_file_example.csv).
+
+## Activity tracker plugin
+
+The **activity tracker plugin** allows to track and record IDE user activity. 
+The list of the columns and activities can be found [here](https://github.com/dkandalov/activity-tracker#log-file-format).
+
+An example of the *activity tracker* file can be found [here](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/activity_tracker_file_example.csv).
+
+## Usage
+
+Use **preprocess_data** method from [preprocessing.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/preprocessing/preprocessing.py).
+
+Argument | Description
+---      | ---
+**path** |  path to the directory with files
+
+The root directory must have the following structure:
+
+```
+-root
+--user_N1
+---task1
+----user_N1_files
+--user_N2
+---task1
+----user_N2_files
+```
+
+The requirements for the user's files:
+- All files have to be in the .csv format.
+- Activity tracker files should have the prefix **ide-events**.

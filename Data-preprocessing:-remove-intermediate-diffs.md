@@ -1,6 +1,7 @@
 ## Description
 
-This module allows to remove intermediate diffs in the files. This means deleting all intermediate code snapshots that are collected during the writing of a code fragment.
+This module allows to remove intermediate diffs in the files. This means deleting all intermediate code snapshots 
+that are collected during the writing of a code fragment.
 
 For example, if we have three consecutive snapshots:
 - ...
@@ -9,7 +10,8 @@ For example, if we have three consecutive snapshots:
 - `print(5)`
 - …,
 
-we would like to delete the first 2 fragments because these are not final states. The final state is a completed row entered by the user.
+we would like to delete the first 2 fragments because these are not final states. 
+The final state is a completed row entered by the user.
 
 ## Usage
 
@@ -22,9 +24,12 @@ Argument                     | Description
 
 An example of the root input directory structure before usage:
 
-- python
-    - pies
-      - ati_{activity tracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
-      - di_{codetracker file id}\_{student file name}\_{hash prefix}.csv
-      - ...
+```
+-root
+  --python
+   ---task1
+    ----user_N1_files
+  --cpp
+   ---task1
+    ----user_N2_files
+```
