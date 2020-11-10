@@ -2,7 +2,7 @@
 
 This module allows to visualize the tasks' distribution. 
 
-**Note**: Run _after_ [split the data](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-split-the-data).
+**Note**: Run _after_ [reorganize files structure](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-reorganize-files-structure).
 
 ## Usage
 
@@ -17,6 +17,6 @@ Argument      | Description
 
 An example of a tasks distribution plot:
 
-![An example of a tasks distribution plot](https://github.com/JetBrains-Research/codetracker-data/wiki/images/tasks_distribution.gif)
+![An example of a tasks distribution plot](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/tasks_distribution.gif)
 
 **Todo: add a new one with different languages**
