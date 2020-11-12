@@ -11,9 +11,7 @@ Use **create_ati_data_plot** function from [ati_data_plots.py](https://github.co
 Argument           | Description
 ---                | ---
 **path**           |  path to a code-tracker file merged with activity-tracker data
----                | ---
 **folder_to_save** |  folder to save the plot; if **None**, plot will not be saved
----                | ---
 **to_show**        |  to show the plot or not to show
 
 
