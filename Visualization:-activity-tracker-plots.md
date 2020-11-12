@@ -17,4 +17,8 @@ Argument           | Description
 
 ## Example
 
+An example of activity-tracker plot for task **brackets**:
+![](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/ati_data_plot.png)
+
+
 
