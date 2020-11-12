@@ -2,7 +2,7 @@
 
 This module allows to visualize actions performed in IDE during the task solving together with the length of the current fragment.
 
-**Note**: Make sure you already have merged the code-tracker data and activity-tracker data, so your data file has activity-tracker columns
+**Note**: Make sure you already have merged the code-tracker data and activity-tracker data, so your data file has activity-tracker columns.
 
 ## Usage
 
