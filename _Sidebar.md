@@ -10,5 +10,5 @@
 - [Visualization](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization)
   - [Participants distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-participants-distribution)
   - [Tasks distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-tasks-distribution)
-  - [Splitting plots](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-splitting-plots)
+  - [Activity tracker plots](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-activity-tracker-plots)
   - [Scoring solutions plots](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-scoring-solutions-plots)
