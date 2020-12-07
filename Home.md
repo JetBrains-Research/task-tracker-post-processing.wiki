@@ -1,13 +1,15 @@
-# Coding Assistant
+# TaskTracker postprocessing
 
-## Short description
+## Overview
 
-The project's goal is analyzing the students' behavior while solving diverse programming tasks and creating an
-assistant system based on previous solutions. The idea is to collapse all partial solutions of each problem
-into a single graph, a solution space, and find the proper path in this graph to suggest the next steps for future
-students.
+This tool prepares raw data collected by [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin) for further analysis. 
+This data contains snapshots of code collected during the solution process and records of user interaction with the IDE.
+
+The tool consists of two major modules:
+- data processing
+- data visualization
 
 ## Documentation
 
-- [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing)
-- [Visualization](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization)
+- [Data processing](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-processing)
+- [Visualization](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Visualization)

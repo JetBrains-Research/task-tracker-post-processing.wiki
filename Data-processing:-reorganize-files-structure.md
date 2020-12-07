@@ -5,7 +5,7 @@ You can find the available tasks in the [const file](https://github.com/JetBrain
 You can visualize the [participant's distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-participants-distribution) _before_ this step and 
 to visualize the [tasks' distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-tasks-distribution) _after_ this step.
 
-**Note:** You can read the instruction on how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing:-find-tests-results-for-the-tasks) page.
+**Note:** You can read the instruction on how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-find-tests-results-for-the-tasks) page.
 
 ## Usage
 

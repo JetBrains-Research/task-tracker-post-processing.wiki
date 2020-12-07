@@ -2,11 +2,11 @@
 
 This module allows to visualize actions performed in IDE during the task solving together with the length of the current fragment.
 
-**Note**: Make sure you already have merged the code-tracker data and activity-tracker data, so your data file has activity-tracker columns.
+**Note**: Make sure you already have merged the task-tracker data and activity-tracker data, so your data file has activity-tracker columns.
 
 ## Usage
 
-Use **create_ati_data_plot** function from [ati_data_plots.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/plots/ati_data_plots.py).
+Use **create_ati_data_plot** function from [ati_data_plots.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/plots/ati_data_plots.py).
 
 Argument           | Description
 ---                | ---
@@ -18,7 +18,7 @@ Argument           | Description
 ## Example
 
 An example of activity-tracker plot for task **brackets**:
-![](https://github.com/JetBrains-Research/codetracker-data/wiki/resources/images/ati_data_plot.png)
+![](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/resources/images/ati_data_plot.png)
 
 
 
