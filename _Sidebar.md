@@ -1,7 +1,7 @@
 - [Home](https://github.com/JetBrains-Research/codetracker-data/wiki/Home)
 - [Data preprocessing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-preprocessing)
   - [Primary data processing](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-primary-data-processing)
-  - [Merge activity-tracker and code-tracker files](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-merge-activity-tracker-and-code-tracker-files)
+  - [Merge activity-tracker and code-tracker files](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-processing:-merge-activity-tracker-and-task-tracker-files)
   - [Find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-find-tests-results-for-the-tasks)
   - [Reorganize files structure](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-reorganize-files-structure)
   - [Remove intermediate diffs](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-remove-intermediate-diffs)
