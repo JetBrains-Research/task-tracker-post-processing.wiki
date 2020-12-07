@@ -1,15 +1,15 @@
 ## Description
 
-This module allows to reorganize the structure of _codetracker files_ according to the tasks. 
-You can find the available tasks in the [const file](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/util/consts.py) (the `TASK` Enum  class). 
-You can visualize the [participant's distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-participants-distribution) _before_ this step and 
-to visualize the [tasks' distribution](https://github.com/JetBrains-Research/codetracker-data/wiki/Visualization:-tasks-distribution) _after_ this step.
+This module allows to reorganize the structure of _TaskTracker files_ according to the tasks. 
+You can find the available tasks in the [const file](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/util/consts.py) (the `TASK` Enum  class). 
+You can visualize the [participant's distribution](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Visualization:-participants-distribution) _before_ this step and 
+to visualize the [tasks' distribution](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Visualization:-tasks-distribution) _after_ this step.
 
-**Note:** You can read the instruction on how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/codetracker-data/wiki/Data-processing:-find-tests-results-for-the-tasks) page.
+**Note:** You can read the instruction on how you can add a new task on the [find tests results for the tasks](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-processing:-find-tests-results-for-the-tasks) page.
 
 ## Usage
 
-Use **reorganize_files_structure** method from [splitting.py](https://github.com/JetBrains-Research/codetracker-data/blob/master/src/main/splitting/splitting.py).
+Use **reorganize_files_structure** method from [splitting.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/splitting/splitting.py).
 
 Argument               | Description
 ---                    | ---

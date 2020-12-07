@@ -15,7 +15,7 @@ The final state is a completed row entered by the user.
 
 ## Usage
 
-Use **remove_intermediate_diffs** method from [intermediate_diffs_removing.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/preprocessing/intermediate_diffs_removing.py).
+Use **remove_intermediate_diffs** method from [intermediate_diffs_removing.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/processing/intermediate_diffs_removing.py).
 
 Argument                     | Description
 ---                                 | ---

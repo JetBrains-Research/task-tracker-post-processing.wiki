@@ -2,7 +2,7 @@
 
 This module allows to visualize the participant's distribution. 
 
-**Note**: Run _before_ [reorganize files structure](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-preprocessing:-reorganize-files-structure) because the structure of the old file is used to count unique users:
+**Note**: Run _before_ [reorganize files structure](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-processing:-reorganize-files-structure) because the structure of the old file is used to count unique users:
 
 ```
 -root

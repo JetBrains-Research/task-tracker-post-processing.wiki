@@ -1,12 +1,12 @@
 ## Description
 
-At this stage, merging data from the [codetracker plugin](https://github.com/elena-lyulina/codetracker) and 
+At this stage, merging data from the [TaskTracker plugin](https://github.com/elena-lyulina/task-tracker-plugin) and 
 [activity tracker plugin](https://plugins.jetbrains.com/plugin/8126-activity-tracker) takes place.
 Code snapshots that did not find activity tracker events are assigned empty values.
 
 ## Usage
 
-Use **merge_ct_with_ati** method from [merging_ct_with_ati.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/preprocessing/merging_ct_with_ati.py).
+Use **merge_ct_with_ati** method from [merging_ct_with_ati.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/processing/merging_ct_with_ati.py).
 
 Argument               | Description
 ---                    | ---

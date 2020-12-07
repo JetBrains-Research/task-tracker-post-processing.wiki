@@ -2,7 +2,7 @@
 
 This module allows to visualize the tasks' distribution. 
 
-**Note**: Run _after_ [reorganize files structure](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-preprocessing:-reorganize-files-structure).
+**Note**: Run _after_ [reorganize files structure](https://github.com/JetBrains-Research/task-tracker-post-processing/wiki/Data-processing:-reorganize-files-structure).
 
 ## Usage
 

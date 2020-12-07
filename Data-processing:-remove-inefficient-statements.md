@@ -13,7 +13,7 @@ the statement `print` is an inefficient statement.
 
 ## Usage
 
-Use **remove_inefficient_statements** method from [inefficient_statements_removing.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/preprocessing/inefficient_statements_removing.py).
+Use **remove_inefficient_statements** method from [inefficient_statements_removing.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/processing/inefficient_statements_removing.py).
 
 Argument                 | Description
 ---                      | ---

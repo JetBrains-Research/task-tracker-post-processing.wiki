@@ -7,7 +7,7 @@ the users' experience. _Int experience_ values can be found in the [const file](
 
 ## Usage
 
-Use **add_int_experience** method from [int_experience_adding.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/preprocessing/int_experience_adding.py).
+Use **add_int_experience** method from [int_experience_adding.py](https://github.com/JetBrains-Research/task-tracker-post-processing/blob/master/src/main/processing/int_experience_adding.py).
 
 Argument                 | Description
 ---                      | ---
